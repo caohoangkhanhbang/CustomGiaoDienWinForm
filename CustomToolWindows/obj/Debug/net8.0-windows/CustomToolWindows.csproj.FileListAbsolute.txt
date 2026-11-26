@@ -1,0 +1,11 @@
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\bin\Debug\net8.0-windows\CustomToolWindows.deps.json
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\bin\Debug\net8.0-windows\CustomToolWindows.dll
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\bin\Debug\net8.0-windows\CustomToolWindows.pdb
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\obj\Debug\net8.0-windows\CustomToolWindows.GeneratedMSBuildEditorConfig.editorconfig
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\obj\Debug\net8.0-windows\CustomToolWindows.AssemblyInfoInputs.cache
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\obj\Debug\net8.0-windows\CustomToolWindows.AssemblyInfo.cs
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\obj\Debug\net8.0-windows\CustomToolWindows.csproj.CoreCompileInputs.cache
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\obj\Debug\net8.0-windows\CustomToolWindows.dll
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\obj\Debug\net8.0-windows\refint\CustomToolWindows.dll
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\obj\Debug\net8.0-windows\CustomToolWindows.pdb
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindows\obj\Debug\net8.0-windows\ref\CustomToolWindows.dll

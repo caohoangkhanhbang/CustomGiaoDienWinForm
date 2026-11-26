@@ -1,0 +1,289 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|d:\\mahacode\\codememory\\customtoolwindowsform\\customtoolwindowsform\\khanhbangcombobox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangcombobox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\rjtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\rjtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\khanhbangtextbox.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangtextbox.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\khanhbangtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\khanhbangtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB7C67DF-FFF0-436B-82DB-AC6ACEB226E7}|CustomToolWindows\\CustomToolWindows.csproj|d:\\mahacode\\codememory\\customtoolwindowsform\\customtoolwindows\\khanhbangbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB7C67DF-FFF0-436B-82DB-AC6ACEB226E7}|CustomToolWindows\\CustomToolWindows.csproj|solutionrelative:customtoolwindows\\khanhbangbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\khanhbangpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\khanhbangbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\khanhbangbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB7C67DF-FFF0-436B-82DB-AC6ACEB226E7}|CustomToolWindows\\CustomToolWindows.csproj|d:\\mahacode\\codememory\\customtoolwindowsform\\customtoolwindows\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB7C67DF-FFF0-436B-82DB-AC6ACEB226E7}|CustomToolWindows\\CustomToolWindows.csproj|solutionrelative:customtoolwindows\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\rjtextbox.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\rjtextbox.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\rjtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\rjtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\khanhbangcombobox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangcombobox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\khanhbangpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\khanhbangpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\customtoolwindowsform\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FE88D93-AA22-4414-96FC-59FBD4BB45EA}|CustomToolWindowsform\\CustomToolWindowsform.csproj|solutionrelative:customtoolwindowsform\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KhanhBangTextBox.Designer.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangTextBox.Designer.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangTextBox.Designer.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangTextBox.Designer.cs",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangTextBox.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T04:01:38.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RJTextBox.cs [Design]",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\RJTextBox.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\RJTextBox.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\RJTextBox.cs [Design]",
+              "RelativeToolTip": "CustomToolWindowsform\\RJTextBox.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:21:57.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KhanhBangCombobox.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangCombobox.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangCombobox.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangCombobox.cs",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangCombobox.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAA+wE8BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T07:46:55.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KhanhBangTextBox.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangTextBox.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangTextBox.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangTextBox.cs",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangTextBox.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAASwBAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T04:01:18.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KhanhBangTextBox.cs [Design]",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangTextBox.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangTextBox.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangTextBox.cs [Design]",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangTextBox.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T04:00:20.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KhanhBangButton.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindows\\KhanhBangButton.cs",
+              "RelativeDocumentMoniker": "CustomToolWindows\\KhanhBangButton.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindows\\KhanhBangButton.cs",
+              "RelativeToolTip": "CustomToolWindows\\KhanhBangButton.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAowEIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:32:43.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\Form1.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\Form1.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\Form1.cs [Design]*",
+              "RelativeToolTip": "CustomToolWindowsform\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T06:48:56.081Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KhanhBangButton.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangButton.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangButton.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangButton.cs",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangButton.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIAwwAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T07:34:55.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KhanhBangButton.cs [Design]",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangButton.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangButton.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangButton.cs [Design]",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangButton.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T07:36:49.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KhanhBangPanel.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangPanel.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangPanel.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangPanel.cs",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangPanel.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAEgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T06:49:22.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindows\\Class1.cs",
+              "RelativeDocumentMoniker": "CustomToolWindows\\Class1.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindows\\Class1.cs",
+              "RelativeToolTip": "CustomToolWindows\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:28:17.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RJTextBox.designer.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\RJTextBox.designer.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\RJTextBox.designer.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\RJTextBox.designer.cs",
+              "RelativeToolTip": "CustomToolWindowsform\\RJTextBox.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:21:48.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RJTextBox.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\RJTextBox.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\RJTextBox.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\RJTextBox.cs",
+              "RelativeToolTip": "CustomToolWindowsform\\RJTextBox.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAANcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:21:40.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "KhanhBangCombobox.cs [Design]",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangCombobox.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangCombobox.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangCombobox.cs [Design]",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangCombobox.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T12:18:22.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\Rectangle.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\Rectangle.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\Rectangle.cs",
+              "RelativeToolTip": "CustomToolWindowsform\\Rectangle.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T08:29:48.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "KhanhBangPanel.cs [Design]",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangPanel.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\KhanhBangPanel.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\KhanhBangPanel.cs [Design]",
+              "RelativeToolTip": "CustomToolWindowsform\\KhanhBangPanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T07:15:33.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CustomToolWindowsform\\Form1.Designer.cs",
+              "ToolTip": "D:\\mahaCode\\CodeMemory\\CustomToolWindowsform\\CustomToolWindowsform\\Form1.Designer.cs*",
+              "RelativeToolTip": "CustomToolWindowsform\\Form1.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T07:15:09.378Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

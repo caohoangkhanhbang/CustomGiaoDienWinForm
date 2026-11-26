@@ -1,0 +1,13 @@
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\bin\Debug\CustomToolWindowsform.exe.config
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\bin\Debug\CustomToolWindowsform.exe
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\bin\Debug\CustomToolWindowsform.pdb
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.csproj.AssemblyReference.cache
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.Properties.Resources.resources
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.csproj.GenerateResource.cache
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.csproj.CoreCompileInputs.cache
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.exe
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.pdb
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.Form1.resources
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomControls.RJControls.RJTextBox.resources
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.KhanhBangTextBox.resources
+D:\mahaCode\CodeMemory\CustomToolWindowsform\CustomToolWindowsform\obj\Debug\CustomToolWindowsform.exe.config
